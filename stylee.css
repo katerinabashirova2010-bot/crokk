@@ -1,0 +1,16 @@
+span {
+  font-family: fantasy;
+  border: 1px;
+  color: rgb(18, 79, 1);
+}
+p {
+  font-family: "Times New Roman", Times, serif;
+  color: black;
+}
+h1 {
+  text-align: center;
+}
+img {
+  width: 800px;
+  height: 400px;
+}
